@@ -1,0 +1,501 @@
+Country,Year,Indeks_Observasi,Cluster_M6
+Argentina,2000,0,2
+Argentina,2001,1,7
+Argentina,2002,2,6
+Argentina,2003,3,6
+Argentina,2004,4,1
+Argentina,2005,5,8
+Argentina,2006,6,8
+Argentina,2007,7,1
+Argentina,2008,8,8
+Argentina,2009,9,5
+Argentina,2010,10,8
+Argentina,2011,11,7
+Argentina,2012,12,5
+Argentina,2013,13,1
+Argentina,2014,14,0
+Argentina,2015,15,3
+Argentina,2016,16,7
+Argentina,2017,17,8
+Argentina,2018,18,5
+Argentina,2019,19,0
+Argentina,2020,20,5
+Argentina,2021,21,0
+Argentina,2022,22,2
+Argentina,2023,23,3
+Argentina,2024,24,0
+Australia,2000,25,6
+Australia,2001,26,2
+Australia,2002,27,4
+Australia,2003,28,1
+Australia,2004,29,0
+Australia,2005,30,5
+Australia,2006,31,6
+Australia,2007,32,8
+Australia,2008,33,4
+Australia,2009,34,2
+Australia,2010,35,1
+Australia,2011,36,0
+Australia,2012,37,5
+Australia,2013,38,7
+Australia,2014,39,5
+Australia,2015,40,8
+Australia,2016,41,8
+Australia,2017,42,5
+Australia,2018,43,5
+Australia,2019,44,7
+Australia,2020,45,3
+Australia,2021,46,3
+Australia,2022,47,2
+Australia,2023,48,6
+Australia,2024,49,5
+Brazil,2000,50,3
+Brazil,2001,51,1
+Brazil,2002,52,0
+Brazil,2003,53,5
+Brazil,2004,54,1
+Brazil,2005,55,7
+Brazil,2006,56,5
+Brazil,2007,57,7
+Brazil,2008,58,1
+Brazil,2009,59,8
+Brazil,2010,60,4
+Brazil,2011,61,2
+Brazil,2012,62,3
+Brazil,2013,63,3
+Brazil,2014,64,5
+Brazil,2015,65,6
+Brazil,2016,66,0
+Brazil,2017,67,3
+Brazil,2018,68,2
+Brazil,2019,69,8
+Brazil,2020,70,0
+Brazil,2021,71,7
+Brazil,2022,72,4
+Brazil,2023,73,3
+Brazil,2024,74,2
+Canada,2000,75,4
+Canada,2001,76,6
+Canada,2002,77,8
+Canada,2003,78,1
+Canada,2004,79,6
+Canada,2005,80,1
+Canada,2006,81,5
+Canada,2007,82,0
+Canada,2008,83,1
+Canada,2009,84,2
+Canada,2010,85,8
+Canada,2011,86,0
+Canada,2012,87,1
+Canada,2013,88,1
+Canada,2014,89,1
+Canada,2015,90,2
+Canada,2016,91,3
+Canada,2017,92,0
+Canada,2018,93,7
+Canada,2019,94,5
+Canada,2020,95,2
+Canada,2021,96,5
+Canada,2022,97,8
+Canada,2023,98,5
+Canada,2024,99,8
+China,2000,100,5
+China,2001,101,0
+China,2002,102,1
+China,2003,103,1
+China,2004,104,5
+China,2005,105,5
+China,2006,106,2
+China,2007,107,8
+China,2008,108,7
+China,2009,109,8
+China,2010,110,5
+China,2011,111,5
+China,2012,112,7
+China,2013,113,4
+China,2014,114,5
+China,2015,115,8
+China,2016,116,0
+China,2017,117,0
+China,2018,118,5
+China,2019,119,5
+China,2020,120,0
+China,2021,121,3
+China,2022,122,7
+China,2023,123,6
+China,2024,124,0
+France,2000,125,8
+France,2001,126,3
+France,2002,127,3
+France,2003,128,7
+France,2004,129,5
+France,2005,130,2
+France,2006,131,7
+France,2007,132,2
+France,2008,133,8
+France,2009,134,4
+France,2010,135,3
+France,2011,136,3
+France,2012,137,3
+France,2013,138,2
+France,2014,139,1
+France,2015,140,1
+France,2016,141,3
+France,2017,142,2
+France,2018,143,1
+France,2019,144,6
+France,2020,145,6
+France,2021,146,3
+France,2022,147,1
+France,2023,148,4
+France,2024,149,2
+Germany,2000,150,2
+Germany,2001,151,3
+Germany,2002,152,0
+Germany,2003,153,3
+Germany,2004,154,1
+Germany,2005,155,7
+Germany,2006,156,0
+Germany,2007,157,5
+Germany,2008,158,6
+Germany,2009,159,7
+Germany,2010,160,4
+Germany,2011,161,1
+Germany,2012,162,2
+Germany,2013,163,6
+Germany,2014,164,8
+Germany,2015,165,3
+Germany,2016,166,7
+Germany,2017,167,1
+Germany,2018,168,1
+Germany,2019,169,0
+Germany,2020,170,3
+Germany,2021,171,6
+Germany,2022,172,8
+Germany,2023,173,8
+Germany,2024,174,8
+India,2000,175,6
+India,2001,176,8
+India,2002,177,6
+India,2003,178,0
+India,2004,179,4
+India,2005,180,6
+India,2006,181,7
+India,2007,182,6
+India,2008,183,7
+India,2009,184,3
+India,2010,185,4
+India,2011,186,5
+India,2012,187,5
+India,2013,188,5
+India,2014,189,0
+India,2015,190,1
+India,2016,191,7
+India,2017,192,5
+India,2018,193,6
+India,2019,194,4
+India,2020,195,8
+India,2021,196,7
+India,2022,197,6
+India,2023,198,2
+India,2024,199,7
+Indonesia,2000,200,4
+Indonesia,2001,201,4
+Indonesia,2002,202,2
+Indonesia,2003,203,3
+Indonesia,2004,204,1
+Indonesia,2005,205,4
+Indonesia,2006,206,6
+Indonesia,2007,207,7
+Indonesia,2008,208,4
+Indonesia,2009,209,6
+Indonesia,2010,210,6
+Indonesia,2011,211,1
+Indonesia,2012,212,3
+Indonesia,2013,213,8
+Indonesia,2014,214,7
+Indonesia,2015,215,1
+Indonesia,2016,216,7
+Indonesia,2017,217,5
+Indonesia,2018,218,4
+Indonesia,2019,219,0
+Indonesia,2020,220,3
+Indonesia,2021,221,7
+Indonesia,2022,222,5
+Indonesia,2023,223,8
+Indonesia,2024,224,2
+Italy,2000,225,2
+Italy,2001,226,5
+Italy,2002,227,3
+Italy,2003,228,4
+Italy,2004,229,1
+Italy,2005,230,0
+Italy,2006,231,6
+Italy,2007,232,3
+Italy,2008,233,6
+Italy,2009,234,4
+Italy,2010,235,5
+Italy,2011,236,1
+Italy,2012,237,0
+Italy,2013,238,4
+Italy,2014,239,0
+Italy,2015,240,8
+Italy,2016,241,1
+Italy,2017,242,2
+Italy,2018,243,6
+Italy,2019,244,7
+Italy,2020,245,4
+Italy,2021,246,6
+Italy,2022,247,6
+Italy,2023,248,4
+Italy,2024,249,7
+Japan,2000,250,8
+Japan,2001,251,0
+Japan,2002,252,4
+Japan,2003,253,1
+Japan,2004,254,4
+Japan,2005,255,2
+Japan,2006,256,6
+Japan,2007,257,4
+Japan,2008,258,6
+Japan,2009,259,5
+Japan,2010,260,4
+Japan,2011,261,5
+Japan,2012,262,8
+Japan,2013,263,0
+Japan,2014,264,7
+Japan,2015,265,2
+Japan,2016,266,0
+Japan,2017,267,3
+Japan,2018,268,1
+Japan,2019,269,0
+Japan,2020,270,4
+Japan,2021,271,2
+Japan,2022,272,0
+Japan,2023,273,2
+Japan,2024,274,5
+Mexico,2000,275,1
+Mexico,2001,276,1
+Mexico,2002,277,4
+Mexico,2003,278,8
+Mexico,2004,279,0
+Mexico,2005,280,4
+Mexico,2006,281,7
+Mexico,2007,282,1
+Mexico,2008,283,1
+Mexico,2009,284,2
+Mexico,2010,285,2
+Mexico,2011,286,0
+Mexico,2012,287,8
+Mexico,2013,288,2
+Mexico,2014,289,7
+Mexico,2015,290,7
+Mexico,2016,291,2
+Mexico,2017,292,7
+Mexico,2018,293,5
+Mexico,2019,294,2
+Mexico,2020,295,5
+Mexico,2021,296,5
+Mexico,2022,297,6
+Mexico,2023,298,2
+Mexico,2024,299,8
+Russia,2000,300,8
+Russia,2001,301,3
+Russia,2002,302,0
+Russia,2003,303,8
+Russia,2004,304,5
+Russia,2005,305,8
+Russia,2006,306,3
+Russia,2007,307,1
+Russia,2008,308,7
+Russia,2009,309,4
+Russia,2010,310,6
+Russia,2011,311,4
+Russia,2012,312,7
+Russia,2013,313,4
+Russia,2014,314,8
+Russia,2015,315,7
+Russia,2016,316,6
+Russia,2017,317,7
+Russia,2018,318,0
+Russia,2019,319,2
+Russia,2020,320,3
+Russia,2021,321,4
+Russia,2022,322,4
+Russia,2023,323,0
+Russia,2024,324,2
+Saudi Arabia,2000,325,6
+Saudi Arabia,2001,326,8
+Saudi Arabia,2002,327,2
+Saudi Arabia,2003,328,7
+Saudi Arabia,2004,329,3
+Saudi Arabia,2005,330,1
+Saudi Arabia,2006,331,1
+Saudi Arabia,2007,332,0
+Saudi Arabia,2008,333,5
+Saudi Arabia,2009,334,3
+Saudi Arabia,2010,335,3
+Saudi Arabia,2011,336,5
+Saudi Arabia,2012,337,7
+Saudi Arabia,2013,338,4
+Saudi Arabia,2014,339,6
+Saudi Arabia,2015,340,1
+Saudi Arabia,2016,341,4
+Saudi Arabia,2017,342,5
+Saudi Arabia,2018,343,2
+Saudi Arabia,2019,344,6
+Saudi Arabia,2020,345,5
+Saudi Arabia,2021,346,2
+Saudi Arabia,2022,347,3
+Saudi Arabia,2023,348,1
+Saudi Arabia,2024,349,3
+South Africa,2000,350,8
+South Africa,2001,351,4
+South Africa,2002,352,6
+South Africa,2003,353,2
+South Africa,2004,354,5
+South Africa,2005,355,4
+South Africa,2006,356,4
+South Africa,2007,357,8
+South Africa,2008,358,5
+South Africa,2009,359,1
+South Africa,2010,360,0
+South Africa,2011,361,4
+South Africa,2012,362,8
+South Africa,2013,363,5
+South Africa,2014,364,0
+South Africa,2015,365,7
+South Africa,2016,366,5
+South Africa,2017,367,1
+South Africa,2018,368,7
+South Africa,2019,369,2
+South Africa,2020,370,3
+South Africa,2021,371,2
+South Africa,2022,372,2
+South Africa,2023,373,6
+South Africa,2024,374,5
+South Korea,2000,375,7
+South Korea,2001,376,2
+South Korea,2002,377,4
+South Korea,2003,378,7
+South Korea,2004,379,2
+South Korea,2005,380,1
+South Korea,2006,381,4
+South Korea,2007,382,4
+South Korea,2008,383,5
+South Korea,2009,384,4
+South Korea,2010,385,1
+South Korea,2011,386,7
+South Korea,2012,387,3
+South Korea,2013,388,0
+South Korea,2014,389,3
+South Korea,2015,390,2
+South Korea,2016,391,4
+South Korea,2017,392,7
+South Korea,2018,393,4
+South Korea,2019,394,7
+South Korea,2020,395,3
+South Korea,2021,396,8
+South Korea,2022,397,3
+South Korea,2023,398,4
+South Korea,2024,399,5
+Spain,2000,400,8
+Spain,2001,401,0
+Spain,2002,402,0
+Spain,2003,403,2
+Spain,2004,404,3
+Spain,2005,405,4
+Spain,2006,406,8
+Spain,2007,407,1
+Spain,2008,408,5
+Spain,2009,409,0
+Spain,2010,410,4
+Spain,2011,411,8
+Spain,2012,412,2
+Spain,2013,413,6
+Spain,2014,414,2
+Spain,2015,415,6
+Spain,2016,416,6
+Spain,2017,417,2
+Spain,2018,418,1
+Spain,2019,419,3
+Spain,2020,420,7
+Spain,2021,421,7
+Spain,2022,422,0
+Spain,2023,423,7
+Spain,2024,424,0
+Turkey,2000,425,5
+Turkey,2001,426,4
+Turkey,2002,427,2
+Turkey,2003,428,4
+Turkey,2004,429,7
+Turkey,2005,430,4
+Turkey,2006,431,2
+Turkey,2007,432,3
+Turkey,2008,433,8
+Turkey,2009,434,5
+Turkey,2010,435,7
+Turkey,2011,436,5
+Turkey,2012,437,5
+Turkey,2013,438,6
+Turkey,2014,439,6
+Turkey,2015,440,0
+Turkey,2016,441,8
+Turkey,2017,442,3
+Turkey,2018,443,4
+Turkey,2019,444,6
+Turkey,2020,445,4
+Turkey,2021,446,4
+Turkey,2022,447,0
+Turkey,2023,448,1
+Turkey,2024,449,7
+UK,2000,450,5
+UK,2001,451,3
+UK,2002,452,0
+UK,2003,453,6
+UK,2004,454,2
+UK,2005,455,2
+UK,2006,456,0
+UK,2007,457,4
+UK,2008,458,7
+UK,2009,459,2
+UK,2010,460,3
+UK,2011,461,8
+UK,2012,462,0
+UK,2013,463,0
+UK,2014,464,2
+UK,2015,465,1
+UK,2016,466,6
+UK,2017,467,0
+UK,2018,468,5
+UK,2019,469,8
+UK,2020,470,0
+UK,2021,471,8
+UK,2022,472,8
+UK,2023,473,7
+UK,2024,474,2
+USA,2000,475,0
+USA,2001,476,2
+USA,2002,477,3
+USA,2003,478,1
+USA,2004,479,5
+USA,2005,480,2
+USA,2006,481,0
+USA,2007,482,8
+USA,2008,483,3
+USA,2009,484,5
+USA,2010,485,0
+USA,2011,486,0
+USA,2012,487,5
+USA,2013,488,6
+USA,2014,489,0
+USA,2015,490,1
+USA,2016,491,7
+USA,2017,492,4
+USA,2018,493,7
+USA,2019,494,7
+USA,2020,495,2
+USA,2021,496,1
+USA,2022,497,0
+USA,2023,498,5
+USA,2024,499,4
