@@ -1,0 +1,10 @@
+Cluster,Fitur_Relatif_Tertinggi,Nilai_Tertinggi,Fitur_Relatif_Terendah,Nilai_Terendah
+0.0,Rainfall Impact (Annual Precipitation in mm),1.4928684420479763,Groundwater Depletion Rate (%),-0.3174210206029461
+1.0,Groundwater Depletion Rate (%),0.7334686359534249,Per Capita Water Use (Liters per Day),-0.9447612895953006
+2.0,Groundwater Depletion Rate (%),0.7262043138811677,Total Water Consumption (Billion Cubic Meters),-0.8684091152175383
+3.0,Total Water Consumption (Billion Cubic Meters),0.781735347459894,Agricultural Water Use (%),-1.0417854916113491
+4.0,Agricultural Water Use (%),0.4830743461821019,Groundwater Depletion Rate (%),-1.0039414601037733
+5.0,Total Water Consumption (Billion Cubic Meters),1.0934493439352322,Rainfall Impact (Annual Precipitation in mm),-0.4877115612152155
+6.0,Industrial Water Use (%),1.2420177572165891,Total Water Consumption (Billion Cubic Meters),-0.6625881536835186
+7.0,Per Capita Water Use (Liters per Day),0.4723659712566094,Household Water Use (%),-1.4062640713632275
+8.0,Groundwater Depletion Rate (%),1.0580741848289468,Per Capita Water Use (Liters per Day),-0.6133825214394644
