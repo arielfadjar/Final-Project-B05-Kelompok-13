@@ -1,0 +1,12 @@
+Aspek,Hasil
+Jumlah observasi,500
+Jumlah fitur,7
+Algoritma final,K-Means
+Jumlah cluster,7
+Random state,0
+n_init,100
+Silhouette Score final,0.1114
+Observasi silhouette negatif,18
+Persentase silhouette negatif,3.6
+Silhouette rata-rata robustness,0.111
+ARI rata-rata robustness,0.4029
