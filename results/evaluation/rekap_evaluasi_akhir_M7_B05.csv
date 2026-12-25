@@ -1,0 +1,2 @@
+Model,Jumlah_Observasi,Jumlah_Fitur,Jumlah_Cluster,Init,N_Init,Max_Iter,Random_State,Silhouette_Score,Davies_Bouldin_Index,Calinski_Harabasz_Score,Inertia
+K-Means Final M6,500,7,9,random,50,300,42,0.1122787263418957,1.7544950084215578,40.91971391842148,2099.93744321246
