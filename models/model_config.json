@@ -1,1 +1,12 @@
-
+{
+  "project_id": "B05",
+  "model": "KMeans",
+  "n_clusters": 9,
+  "init": "random",
+  "n_init": 50,
+  "max_iter": 300,
+  "random_state": 42,
+  "n_observations": 500,
+  "n_features": 7,
+  "silhouette_score": 0.112279
+}
