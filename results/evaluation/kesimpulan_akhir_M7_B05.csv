@@ -1,0 +1,7 @@
+No,Aspek,Hasil
+1,Dataset,500 observasi dengan 7 fitur numerik.
+2,Algoritma,K-Means Clustering.
+3,Model Final,9 cluster.
+4,Evaluasi,Silhouette Score 0.1123.
+5,Interpretasi,Setiap cluster memiliki karakteristik relatif berdasarkan tujuh fitur penggunaan air.
+6,Keterbatasan,Pemisahan cluster masih lemah dan dataset merupakan data agregat negara-tahun.

@@ -1,0 +1,6 @@
+Aspek,Temuan,Keterbatasan
+Kualitas pemisahan cluster,Silhouette Score sebesar 0.1123,Nilai menunjukkan pemisahan cluster masih lemah dan terdapat kemungkinan tumpang tindih antarcluster.
+Jumlah cluster,Model menghasilkan 9 cluster,Pembagian cluster bergantung pada konfigurasi dan pemilihan jumlah cluster.
+Jumlah observasi,Dataset memiliki 500 observasi,Jumlah observasi dan cakupan negara membatasi generalisasi hasil.
+Karakteristik dataset,Data berbentuk agregat negara dan tahun,Hasil tidak menggambarkan perilaku setiap rumah tangga secara individual.
+Interpretasi cluster,Interpretasi menggunakan tujuh fitur numerik,Karakteristik cluster merupakan pola relatif dan tidak membuktikan hubungan sebab-akibat.
