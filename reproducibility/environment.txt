@@ -1,0 +1,26 @@
+PROJECT: B05 - Pola Penggunaan Air Rumah Tangga
+COURSE: Machine Learning
+GROUP: 13
+
+PROGRAMMING LANGUAGE:
+Python
+
+DEVELOPMENT ENVIRONMENT:
+Visual Studio Code
+Jupyter Notebook
+
+REQUIRED LIBRARIES:
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+openpyxl
+jupyter
+ipykernel
+
+DATASET:
+cleaned_global_water_consumption.csv
+
+DATASET SOURCE:
+https://www.kaggle.com/datasets/atharvasoundankar/global-water-consumption-dataset-2000-2024
