@@ -103,26 +103,42 @@ Silhouette Score menunjukkan kualitas pemisahan cluster, sedangkan ARI digunakan
 
 **Catatan:** Nilai Silhouette Score menunjukkan bahwa pemisahan antarcluster masih relatif lemah. Oleh karena itu, hasil clustering perlu diinterpretasikan secara hati-hati dan tidak dianggap sebagai pengelompokan yang sepenuhnya terpisah.
 
+
 ## 6. Struktur Repository
 
-Struktur repository dikembangkan untuk menyimpan notebook, dokumentasi, hasil eksperimen, dan laporan proyek.
+Repository ini dikembangkan untuk menyimpan dataset, notebook, dokumentasi proyek, eksperimen machine learning, model final, hasil evaluasi, visualisasi, source code, dan laporan Project B05.
 
 ```text
-UTS-Kelompok-13/
+Final-Project-B05-Kelompok-13/
 │
 ├── README.md
 ├── requirements.txt
+├── .gitignore
 │
 ├── data/
+│   ├── cleaned_global_water_consumption.csv
 │   └── README.md
 │
-├── notebooks/
-│   └── Notebook UTS Kelompok 13.ipynb
+├── docs/
+│   ├── dataset_description.md
+│   ├── problem_formulation.md
+│   ├── project_overview.md
+│   └── references.md
 │
-├── results/
-│   ├── tables/
-│   ├── figures/
-│   └── evaluation/
+├── experiments/
+│   ├── baseline/
+│   ├── candidate_models/
+│   ├── feature_experiments/
+│   ├── hyperparameter_tuning/
+│   └── model_comparison/
+│
+├── models/
+│   ├── model_config.json
+│   └── final_model/
+│
+├── notebooks/
+│   ├── Notebook UTS Kelompok 13.ipynb
+│   └── Notebook_Final_Project_Kelompok_13.ipynb
 │
 ├── reports/
 │   ├── M1-M5/
@@ -130,13 +146,46 @@ UTS-Kelompok-13/
 │   ├── M7/
 │   └── final_report/
 │
-└── reproducibility/
-    ├── environment.txt
-    ├── random_state.md
-    └── run_instructions.md
+├── reproducibility/
+│   ├── environment.txt
+│   ├── experiment_config.json
+│   ├── random_state.md
+│   └── run_instructions.md
+│
+├── results/
+│   ├── evaluation/
+│   ├── figures/
+│   └── tables/
+│
+└── src/
+    ├── __init__.py
+    ├── config.py
+    ├── data_preprocessing.py
+    ├── evaluation.py
+    ├── models.py
+    ├── run_pipeline.py
+    ├── visualization.py
+    └── README.md
 ```
 
-*Catatan: Struktur folder akan dilengkapi secara bertahap sesuai perkembangan proyek.*
+### Penjelasan Struktur Folder
+
+| Folder/File | Keterangan |
+|---|---|
+| `data/` | Menyimpan dataset yang digunakan dalam proyek. |
+| `docs/` | Dokumentasi masalah, dataset, dan referensi. |
+| `experiments/` | Menyimpan dokumentasi eksperimen baseline, kandidat model, fitur, tuning, dan perbandingan model. |
+| `models/` | Menyimpan konfigurasi dan model machine learning final. |
+| `notebooks/` | Menyimpan notebook UTS dan notebook final project. |
+| `reports/` | Menyimpan dokumentasi laporan setiap milestone dan laporan akhir. |
+| `reproducibility/` | Menyimpan konfigurasi lingkungan, random state, dan petunjuk menjalankan ulang proyek. |
+| `results/evaluation/` | Menyimpan hasil evaluasi dan artefak model. |
+| `results/figures/` | Menyimpan grafik dan visualisasi hasil eksperimen. |
+| `results/tables/` | Menyimpan tabel hasil clustering dan analisis. |
+| `src/` | Menyimpan source code untuk preprocessing, pemodelan, evaluasi, dan visualisasi. |
+| `requirements.txt` | Daftar pustaka Python yang diperlukan. |
+| `.gitignore` | Mengatur file dan folder yang tidak perlu dimasukkan ke Git. |
+
 
 ## 7. Persiapan dan Instalasi
 
