@@ -192,7 +192,7 @@ Beberapa keterbatasan dalam proyek ini adalah:
 4. Interpretasi cluster hanya menggambarkan pola berdasarkan variabel yang tersedia dalam dataset.
 5. Hasil analisis tidak dapat secara langsung digunakan untuk menyimpulkan perilaku penggunaan air setiap individu atau rumah tangga.
 
-## 11. Kesimpulan Sementara
+## 11. Kesimpulan 
 
 Proyek ini menerapkan pendekatan Unsupervised Learning untuk menganalisis pola penggunaan air berdasarkan data dari 20 negara selama periode 2000–2024.
 
